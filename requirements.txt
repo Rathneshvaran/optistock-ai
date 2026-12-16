@@ -1,0 +1,8 @@
+pandas
+numpy
+pm4py
+fastapi
+uvicorn
+python-multipart
+xgboost
+scikit-learn
