@@ -1,0 +1,14 @@
+
+case_id,activity,timestamp,department,resource
+PO1001,Order Created,2026-12-01 09:00:00,Sales,System
+PO1001,Stock Check,2026-12-01 09:15:00,Inventory,System
+PO1001,Purchase Requested,2026-12-01 10:00:00,Procurement,Employee1
+PO1001,Manager Approval,2026-12-01 14:00:00,Management,Manager1
+PO1001,Supplier Order Sent,2026-12-03 14:00:00,Procurement,Employee1
+PO1001,Goods Received,2026-12-06 14:00:00,Warehouse,Employee2
+PO1002,Order Created,2026-12-01 10:00:00,Sales,System
+PO1002,Stock Check,2026-12-01 10:20:00,Inventory,System
+PO1002,Purchase Requested,2026-12-01 11:00:00,Procurement,Employee1
+PO1002,Manager Approval,2026-12-01 12:00:00,Management,Manager1
+PO1002,Supplier Order Sent,2026-12-01 13:00:00,Procurement,Employee1
+PO1002,Goods Received,2026-12-02 13:00:00,Warehouse,Employee2
