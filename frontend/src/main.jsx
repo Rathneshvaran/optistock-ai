@@ -101,11 +101,16 @@ const demoProcess = {
   ]
 };
 
+
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "";
+
 async function getJson(url) {
-  const response = await fetch(url);
+  const response = await fetch(`${API_BASE_URL}${url}`);
   if (!response.ok) throw new Error(`${response.status} ${response.statusText}`);
   return response.json();
 }
+
+
 function unwrap(payload) { return payload?.data ?? payload; }
 function currency(n) { return new Intl.NumberFormat("en-IN", { maximumFractionDigits: 0 }).format(Number(n || 0)); }
 
